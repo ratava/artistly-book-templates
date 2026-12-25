@@ -1,0 +1,10 @@
+{
+  "name": "Live Test Classic",
+  "book_type": "chapter-book",
+  "description": "A test of the submission route (issue form, check, approve to PR). It will be closed without merging.",
+  "author": "ratava",
+  "author_url": "https://github.com/ratava",
+  "licence": "CC0-1.0",
+  "added": "2026-12-25",
+  "issue": 1
+}

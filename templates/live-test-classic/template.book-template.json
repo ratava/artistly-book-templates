@@ -1,0 +1,27 @@
+{
+ "kind": "prose",
+ "name": "Live Test Classic",
+ "made": "2026-12-26",
+ "builder": "wesDev Artistly Book Builder",
+ "base": "Classic Middle Grade",
+ "print": {
+  "body_pt": 12,
+  "lead_pt": 16.5,
+  "chapter_title_pt": 20,
+  "fonts": {
+   "chapter_title": "display"
+  }
+ },
+ "fonts_by_language": {
+  "en": {
+   "r": "google:PT Serif",
+   "i": "google:PT Serif",
+   "b": "google:PT Serif",
+   "bi": "google:PT Serif",
+   "display": "google:PT Sans Narrow"
+  }
+ },
+ "language": "en",
+ "format": "wesdev-book-template",
+ "format_version": 1
+}
