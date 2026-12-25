@@ -1,0 +1,63 @@
+{
+ "kind": "comic",
+ "name": "Saturday Funnies",
+ "made": "2026-12-26",
+ "builder": "wesDev Artistly Book Builder",
+ "comic": {
+  "lettering": {
+   "size_pt": 10.5,
+   "line_height": 1.12,
+   "caps": true,
+   "color": "#1C1C28",
+   "fill": "#FFFFFF",
+   "stroke": "#1C1C28",
+   "stroke_pt": 1.1
+  },
+  "caption": {
+   "size_pt": 10,
+   "caps": true,
+   "align": "left",
+   "color": "#1C1C28",
+   "fill": "#FFE45C"
+  },
+  "sfx": {
+   "size_pt": 44,
+   "caps": true,
+   "color": "#FFD23F",
+   "outline": "#1C1C28",
+   "outline_pt": 3
+  },
+  "gutter_in": 0.16,
+  "border": {
+   "width_pt": 2.4,
+   "color": "#1C1C28"
+  },
+  "paper": "#FFFFFF"
+ },
+ "comic_fonts": {
+  "lettering": "google:Mali",
+  "lettering_bold": "google:Mali",
+  "caption": "google:Mali",
+  "sfx": "google:Luckiest Guy"
+ },
+ "font": {},
+ "fonts": {
+  "text": "google:Mali",
+  "bold": "google:Mali",
+  "heading": "google:Mali"
+ },
+ "language": "en",
+ "groups": {
+  "title": {
+   "size_pt": 26,
+   "align": "center"
+  },
+  "kind:text": {
+   "size_pt": 9,
+   "align": "center",
+   "text_box": "bottom"
+  }
+ },
+ "format": "wesdev-book-template",
+ "format_version": 1
+}

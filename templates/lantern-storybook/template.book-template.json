@@ -1,0 +1,35 @@
+{
+ "kind": "picture",
+ "name": "Lantern Storybook",
+ "made": "2026-12-26",
+ "builder": "wesDev Artistly Book Builder",
+ "font": {
+  "size_pt": 19,
+  "line_spacing": 1.4,
+  "text_color": "#1E2A4A",
+  "heading_color": "#8A5A1C",
+  "align": "center",
+  "text_box": "bottom",
+  "glow": false
+ },
+ "text_margin_in": 0.6,
+ "fonts": {
+  "text": "google:Gentium Book Plus",
+  "bold": "google:Gentium Book Plus",
+  "heading": "google:Gentium Book Plus"
+ },
+ "language": "en",
+ "groups": {
+  "title": {
+   "text_box": "bottom"
+  },
+  "kind:image": {
+   "text_box": "bottom"
+  },
+  "opener": {
+   "text_box": "bottom"
+  }
+ },
+ "format": "wesdev-book-template",
+ "format_version": 1
+}

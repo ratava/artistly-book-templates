@@ -1,0 +1,107 @@
+{
+  "format": "wesdev-book-template-index",
+  "format_version": 1,
+  "library": "https://github.com/ratava/artistly-book-templates",
+  "licence": "CC0-1.0",
+  "templates": [
+    {
+      "id": "lamplight-adventure",
+      "name": "Lamplight Adventure",
+      "kind": "prose",
+      "book_type": "chapter-book",
+      "description": "A roomy middle-grade adventure: Gentium Book Plus at 12.5 pt with generous leading, and bold Yeseva One chapter titles and drop caps.",
+      "author": "Brent Wesley",
+      "author_url": "https://github.com/ratava",
+      "licence": "CC0-1.0",
+      "language": "en",
+      "file": "templates/lamplight-adventure/template.book-template.json",
+      "preview": "templates/lamplight-adventure/preview.png",
+      "sha256": "3a5b5e7b93212c2f3ac17a8e3b0a6104de84761de454b9a2f919230f96b7d116",
+      "size": 772,
+      "format_version": 1,
+      "fonts": {
+        "google": [
+          "Gentium Book Plus",
+          "Yeseva One"
+        ],
+        "embedded": []
+      },
+      "made": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "lantern-storybook",
+      "name": "Lantern Storybook",
+      "kind": "picture",
+      "book_type": "picture-book",
+      "description": "A warm, classic read-aloud look for ages 3 to 8: Gentium Book Plus in deep navy, centred under the picture, with amber headings. Suits soft painted or storybook-style art.",
+      "author": "Brent Wesley",
+      "author_url": "https://github.com/ratava",
+      "licence": "CC0-1.0",
+      "language": "en",
+      "file": "templates/lantern-storybook/template.book-template.json",
+      "preview": "templates/lantern-storybook/preview.png",
+      "sha256": "57041dc0d7083fcc8e4cc82197c3cdcd9b585f75c373a77ac13176d236a9edef",
+      "size": 673,
+      "format_version": 1,
+      "fonts": {
+        "google": [
+          "Gentium Book Plus"
+        ],
+        "embedded": []
+      },
+      "made": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "market-fresh-cookbook",
+      "name": "Market Fresh Cookbook",
+      "kind": "picture",
+      "book_type": "cookbook",
+      "description": "A clean, fresh cookbook: PT Serif for methods and ingredients, tall PT Sans Narrow recipe titles in garden green, and white titles over the section-opener photographs.",
+      "author": "Brent Wesley",
+      "author_url": "https://github.com/ratava",
+      "licence": "CC0-1.0",
+      "language": "en",
+      "file": "templates/market-fresh-cookbook/template.book-template.json",
+      "preview": "templates/market-fresh-cookbook/preview.png",
+      "sha256": "c76b5c775f42ecafbc1ac1a21a2ec3f47d06a09ebc81e9504ef06c8b28e2216a",
+      "size": 1184,
+      "format_version": 1,
+      "fonts": {
+        "google": [
+          "PT Sans Narrow",
+          "PT Serif"
+        ],
+        "embedded": []
+      },
+      "made": "2026-12-26",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "saturday-funnies",
+      "name": "Saturday Funnies",
+      "kind": "comic",
+      "book_type": "comic",
+      "description": "Bright Sunday-paper comic lettering: Mali in capitals, yellow caption boxes, heavy black panel borders and big yellow Luckiest Guy sound effects.",
+      "author": "Brent Wesley",
+      "author_url": "https://github.com/ratava",
+      "licence": "CC0-1.0",
+      "language": "en",
+      "file": "templates/saturday-funnies/template.book-template.json",
+      "preview": "templates/saturday-funnies/preview.png",
+      "sha256": "7eff4c3f8c788a69aff324608f53786b17a71739181f92642fc53745542e2953",
+      "size": 1131,
+      "format_version": 1,
+      "fonts": {
+        "google": [
+          "Luckiest Guy",
+          "Mali"
+        ],
+        "embedded": []
+      },
+      "made": "2026-12-26",
+      "added": "2026-12-26"
+    }
+  ]
+}

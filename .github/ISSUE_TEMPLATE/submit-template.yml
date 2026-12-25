@@ -1,0 +1,72 @@
+name: Share a template
+description: Offer a Book text template to the community library (it's checked automatically, then the maintainer publishes it).
+title: "Template: "
+labels: ["template submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Make the two files in the book builder: on the **Book text** step, press **Share template file...**, give it a name and press **Make share file**. It downloads `name.book-template.json`, and the status line offers `name.preview.png`, a picture of the page on screen. Drag both into the boxes below.
+
+        A template holds text settings only (fonts, sizes, colours, spacing, layout): never your book's words or pictures. Fonts go in only when they are under the SIL Open Font License or the Apache License, or come from Google Fonts.
+  - type: input
+    id: name
+    attributes:
+      label: Template name
+      description: How it is listed in the builder. Up to 80 characters.
+      placeholder: Cosy Bedtime Storybook
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Book type
+      options:
+        - Picture book
+        - Cookbook
+        - Chapter book or novel
+        - Comic or manga
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: One or two sentences, up to 400 characters. What kind of book it suits and what it looks like.
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Credit as
+      description: The name shown with the template. Leave it empty to be credited by your GitHub name.
+  - type: input
+    id: link
+    attributes:
+      label: Credit link
+      description: An https link shown with your name (your website or profile). Leave it empty to link your GitHub profile.
+  - type: textarea
+    id: file
+    attributes:
+      label: Template file
+      description: Drag the .book-template.json file the builder made into this box.
+    validations:
+      required: true
+  - type: textarea
+    id: preview
+    attributes:
+      label: Preview picture
+      description: Drag the .preview.png the builder made into this box. It shows the page that was on screen, with its words and picture, and it is published with the template, so choose a page you are happy to show.
+    validations:
+      required: true
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Agreement
+      options:
+        - label: I made this template, or I have the right to share it.
+          required: true
+        - label: I give it to the public domain under CC0 1.0, so anyone may use it in any book, including books they sell, without credit.
+          required: true
+        - label: Every font file inside it is under the SIL Open Font License or the Apache License (the check reads each font to confirm).
+          required: true

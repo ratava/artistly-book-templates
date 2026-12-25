@@ -1,0 +1,38 @@
+{
+ "kind": "prose",
+ "name": "Lamplight Adventure",
+ "made": "2026-12-26",
+ "builder": "wesDev Artistly Book Builder",
+ "base": "Classic Middle Grade",
+ "print": {
+  "margins": {
+   "inside": 0.75,
+   "outside": 0.6,
+   "top": 0.85,
+   "bottom": 0.85
+  },
+  "body_pt": 12.5,
+  "lead_pt": 17.5,
+  "indent_pt": 16,
+  "head_pt": 9,
+  "folio_pt": 9.5,
+  "chapter_title_pt": 22,
+  "fonts": {
+   "title": "display",
+   "chapter_title": "display",
+   "drop_cap": "display"
+  }
+ },
+ "fonts_by_language": {
+  "en": {
+   "r": "google:Gentium Book Plus",
+   "i": "google:Gentium Book Plus",
+   "b": "google:Gentium Book Plus",
+   "bi": "google:Gentium Book Plus",
+   "display": "google:Yeseva One"
+  }
+ },
+ "language": "en",
+ "format": "wesdev-book-template",
+ "format_version": 1
+}

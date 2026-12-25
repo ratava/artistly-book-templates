@@ -1,0 +1,61 @@
+{
+ "kind": "picture",
+ "name": "Market Fresh Cookbook",
+ "made": "2026-12-26",
+ "builder": "wesDev Artistly Book Builder",
+ "font": {
+  "size_pt": 10.5,
+  "line_spacing": 1.25,
+  "text_color": "#24302A",
+  "align": "left",
+  "heading_size_pt": 30,
+  "heading_color": "#2F6B3F"
+ },
+ "text_margin_in": 0.55,
+ "fonts": {
+  "text": {
+   "file": "PT_Serif-Web-Regular.ttf",
+   "google": "PT Serif"
+  },
+  "bold": {
+   "file": "PT_Serif-Web-Bold.ttf",
+   "google": "PT Serif"
+  },
+  "heading": "google:PT Sans Narrow"
+ },
+ "language": "en",
+ "groups": {
+  "title": {
+   "size_pt": 16,
+   "heading_size_pt": 48,
+   "align": "center",
+   "text_box": "middle",
+   "font": {
+    "file": "PT_Serif-Web-Regular.ttf",
+    "google": "PT Serif"
+   }
+  },
+  "kind:text": {
+   "align": "left"
+  },
+  "opener": {
+   "size_pt": 16,
+   "heading_size_pt": 54,
+   "text_color": "#FFFFFF",
+   "heading_color": "#FFFFFF",
+   "align": "left",
+   "text_box": "top-left",
+   "font": {
+    "file": "PT_Serif-Web-Regular.ttf",
+    "google": "PT Serif"
+   }
+  },
+  "numbered": {
+   "heading_size_pt": 30,
+   "line_spacing": 1.2,
+   "align": "left"
+  }
+ },
+ "format": "wesdev-book-template",
+ "format_version": 1
+}
